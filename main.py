@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "My 2026 in review: I woke up every fifteen minutes to hunt for a "
-    "better life, which made me less a dreamer than a snooze button "
+    "One star for plot: my 2026 was me waking every fifteen minutes "
+    "to hunt a better life, less a dreamer than a snooze button "
     "with a business plan."
 )
 
